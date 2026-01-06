@@ -12,6 +12,7 @@ spring:
       discovery: #服务注册相关配置
         namespace: dev402
         group: xuecheng-plus-project
+        ip: 192.168.101.1
       config: #配置文件相关配置
         namespace: dev402
         group: xuecheng-plus-project
@@ -44,6 +45,11 @@ spring:
 #    url: jdbc:mysql://192.168.101.65:3306/xc402_content?serverTimezone=UTC&userUnicode=true&useSSL=false&
 #    username: root
 #    password: mysql
+
+  redis:
+    host: 192.168.101.65  # 虚拟机的IP
+    port: 6379          # 这里是不需要密码的
+    database: 0
 
   profiles:
     active: dev   #环境名

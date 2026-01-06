@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="JUnit Vintage" tests="0" skipped="0" failures="0" errors="0" time="0.002" hostname="AndyLin" timestamp="2026-01-06T20:20:21">
+<properties>
+<property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+<property name="file.encoding" value="GBK"/>
+<property name="file.encoding.pkg" value="sun.io"/>
+<property name="file.separator" value="\"/>
+<property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+<property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+<property name="java.class.path" value="D:\code\undergraduated_3_up\SoftWare_Test\fromBo_2.0plus\xuechengPlus\xuechengPlus\xuecheng-plus-project\xuecheng-plus-content\xuecheng-plus-content-service\lib\junit-platform-console-standalone-1.9.3.jar;C:\Users\22987\AppData\Local\Temp\jacocoagent9219190668270064312.jar"/>
+<property name="java.class.version" value="52.0"/>
+<property name="java.endorsed.dirs" value="C:\Users\22987\.jdks\corretto-1.8.0_472\jre\lib\endorsed"/>
+<property name="java.ext.dirs" value="C:\Users\22987\.jdks\corretto-1.8.0_472\jre\lib\ext;C:\Windows\Sun\Java\lib\ext"/>
+<property name="java.home" value="C:\Users\22987\.jdks\corretto-1.8.0_472\jre"/>
+<property name="java.io.tmpdir" value="C:\Users\22987\AppData\Local\Temp\"/>
+<property name="java.library.path" value="C:\Users\22987\.jdks\corretto-1.8.0_472\jre\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;D:\ZenTao\ZenTao\bin\git\cmd;D:\ZenTao\ZenTao\bin\php;D:\ZenTao\ZenTao\bin\sliksvn;D:\ZenTao\ZenTao\zbox\nssm\win64;D:\Program Files\Python313\Scripts\;D:\Program Files\Python313\;C:\Program Files\Python39\Scripts\;C:\Program Files\Python39\;C:\Program Files (x86)\VMware\VMware Workstation\bin\;D:\学习软件\newone;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Users\22987\.jdks\corretto-17.0.12\bin;C:\Users\22987\.jdks\corretto-17.0.12\jdk\bin;D:\apache-tomcat-10.1.36\lib;;D:\apache-tomcat-10.1.36\bin;;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\Program Files\;C:\Program Files\Docker\Docker\resources\bin;D:\LoadRunner\bin\Silk\Silk Performer 21.0;D:\Program Files\Python310\Scripts\;D:\Program Files\Python310\;C:\Users\22987\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\22987\AppData\Local\Programs\Python\Python310\;C:\Users\22987\AppData\Local\Programs\Python\Python39\Scripts\;C:\Users\22987\AppData\Local\Programs\Python\Python39\;C:\Users\22987\AppData\Local\Microsoft\WindowsApps;C:\Users\22987\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\22987\.dotnet\tools;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2023.3.4\bin;;D:\IntelliJ IDEA 2024.1.2\bin;;D:\DataGrip 2024.2.2\bin;;C:\Users\22987\AppData\Roaming\nvm;C:\Program Files\nodejs;C:\Program Files\nodejs\node_global;D:\iverilog-v12\iverilog\bin;D:\iverilog-v12\iverilog\gtkwave\bin;C:\msys64\ucrt64\bin;C:\msys64\mingw64\bin;D:\Android\FlutterSDK\flutter_windows_3.24.3-stable\flutter\bin;C:\Users\22987\AppData\Local\Pub\Cache\bin;C:\Program Files\Docker\Docker\resources\bin;D:\Google Antigravity\Antigravity\bin;."/>
+<property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+<property name="java.runtime.version" value="1.8.0_472-b08"/>
+<property name="java.specification.maintenance.version" value="6"/>
+<property name="java.specification.name" value="Java Platform API Specification"/>
+<property name="java.specification.vendor" value="Oracle Corporation"/>
+<property name="java.specification.version" value="1.8"/>
+<property name="java.vendor" value="Amazon.com Inc."/>
+<property name="java.vendor.url" value="https://aws.amazon.com/corretto/"/>
+<property name="java.vendor.url.bug" value="https://github.com/corretto/corretto-8/issues/"/>
+<property name="java.version" value="1.8.0_472"/>
+<property name="java.vm.info" value="mixed mode"/>
+<property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+<property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+<property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+<property name="java.vm.specification.version" value="1.8"/>
+<property name="java.vm.vendor" value="Amazon.com Inc."/>
+<property name="java.vm.version" value="25.472-b08"/>
+<property name="line.separator" value="
+"/>
+<property name="os.arch" value="amd64"/>
+<property name="os.name" value="Windows 11"/>
+<property name="os.version" value="10.0"/>
+<property name="path.separator" value=";"/>
+<property name="sun.arch.data.model" value="64"/>
+<property name="sun.boot.class.path" value="C:\Users\22987\.jdks\corretto-1.8.0_472\jre\lib\resources.jar;C:\Users\22987\.jdks\corretto-1.8.0_472\jre\lib\rt.jar;C:\Users\22987\.jdks\corretto-1.8.0_472\jre\lib\sunrsasign.jar;C:\Users\22987\.jdks\corretto-1.8.0_472\jre\lib\jsse.jar;C:\Users\22987\.jdks\corretto-1.8.0_472\jre\lib\jce.jar;C:\Users\22987\.jdks\corretto-1.8.0_472\jre\lib\charsets.jar;C:\Users\22987\.jdks\corretto-1.8.0_472\jre\lib\jfr.jar;C:\Users\22987\.jdks\corretto-1.8.0_472\jre\classes"/>
+<property name="sun.boot.library.path" value="C:\Users\22987\.jdks\corretto-1.8.0_472\jre\bin"/>
+<property name="sun.cpu.endian" value="little"/>
+<property name="sun.cpu.isalist" value="amd64"/>
+<property name="sun.desktop" value="windows"/>
+<property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+<property name="sun.java.command" value="D:\code\undergraduated_3_up\SoftWare_Test\fromBo_2.0plus\xuechengPlus\xuechengPlus\xuecheng-plus-project\xuecheng-plus-content\xuecheng-plus-content-service\lib\junit-platform-console-standalone-1.9.3.jar --classpath target/ant-build/classpath.jar --reports-dir result --select-class com.xuecheng.content.CourseBaseInfoServiceTests --select-class com.xuecheng.content.CourseCategoryServiceTests"/>
+<property name="sun.java.launcher" value="SUN_STANDARD"/>
+<property name="sun.jnu.encoding" value="GBK"/>
+<property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+<property name="sun.os.patch.level" value=""/>
+<property name="user.country" value="CN"/>
+<property name="user.dir" value="D:\code\undergraduated_3_up\SoftWare_Test\fromBo_2.0plus\xuechengPlus\xuechengPlus\xuecheng-plus-project\xuecheng-plus-content\xuecheng-plus-content-service"/>
+<property name="user.home" value="C:\Users\22987"/>
+<property name="user.language" value="zh"/>
+<property name="user.name" value="22987"/>
+<property name="user.script" value=""/>
+<property name="user.timezone" value="Asia/Shanghai"/>
+<property name="user.variant" value=""/>
+</properties>
+<system-out><![CDATA[
+unique-id: [engine:junit-vintage]
+display-name: JUnit Vintage
+]]></system-out>
+</testsuite>

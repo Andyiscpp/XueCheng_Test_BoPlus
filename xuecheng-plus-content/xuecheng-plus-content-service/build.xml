@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="xuecheng-plus-content-service-full" default="all-reports" basedir="."
+         xmlns:jacoco="antlib:org.jacoco.ant"> <property name="src.dir" value="src/main/java"/>
+    <property name="test.src.dir" value="src/test/java"/>
+    <property name="test.res.dir" value="src/test/resources"/>
+    <property name="lib.dir" value="lib"/>
+    <property name="build.dir" value="target/ant-build"/>
+    <property name="classes.dir" value="${build.dir}/classes"/>
+    <property name="test.classes.dir" value="${build.dir}/test-classes"/>
+
+    <property name="result.dir" value="result"/>
+    <property name="report.html.dir" value="${result.dir}/html-test-report"/>
+    <property name="report.coverage.dir" value="${result.dir}/coverage-report"/>
+    <property name="jacoco.exec.file" value="${build.dir}/jacoco.exec"/>
+
+    <taskdef uri="antlib:org.jacoco.ant" resource="org/jacoco/ant/antlib.xml">
+        <classpath path="${lib.dir}/jacocoant.jar"/>
+    </taskdef>
+
+    <path id="project.classpath">
+        <fileset dir="${lib.dir}"><include name="**/*.jar"/></fileset>
+    </path>
+
+    <target name="clean">
+        <delete dir="${build.dir}"/>
+        <delete dir="${result.dir}"/>
+    </target>
+
+    <target name="init">
+        <mkdir dir="${classes.dir}"/>
+        <mkdir dir="${test.classes.dir}"/>
+        <mkdir dir="${result.dir}"/>
+        <mkdir dir="${report.html.dir}"/>
+        <mkdir dir="${report.coverage.dir}"/>
+    </target>
+
+    <target name="compile" depends="init">
+        <javac srcdir="${src.dir}" destdir="${classes.dir}" debug="true" includeantruntime="false" encoding="UTF-8" fork="true">
+            <classpath refid="project.classpath"/>
+        </javac>
+        <copy todir="${classes.dir}">
+            <fileset dir="${src.dir}"><include name="**/*.xml"/><include name="**/*.properties"/></fileset>
+        </copy>
+    </target>
+
+    <target name="compile-test" depends="compile">
+        <javac srcdir="${test.src.dir}" destdir="${test.classes.dir}" debug="true" includeantruntime="false" encoding="UTF-8" fork="true">
+            <classpath>
+                <pathelement location="${classes.dir}"/>
+                <path refid="project.classpath"/>
+            </classpath>
+        </javac>
+        <copy todir="${test.classes.dir}">
+            <fileset dir="${test.res.dir}" erroronmissingdir="false"><include name="**/*.*"/></fileset>
+        </copy>
+    </target>
+
+    <target name="test" depends="compile-test">
+        <manifestclasspath property="jar.classpath" jarfile="${build.dir}/classpath.jar">
+            <classpath>
+                <pathelement location="${classes.dir}"/>
+                <pathelement location="${test.classes.dir}"/>
+                <path refid="project.classpath"/>
+            </classpath>
+        </manifestclasspath>
+        <jar destfile="${build.dir}/classpath.jar">
+            <manifest><attribute name="Class-Path" value="${jar.classpath}"/></manifest>
+        </jar>
+
+        <echo message="正在执行测试并统计覆盖率..."/>
+        <jacoco:coverage destfile="${jacoco.exec.file}">
+            <java jar="${lib.dir}/junit-platform-console-standalone-1.9.3.jar" fork="true" failonerror="true">
+                <arg value="--classpath"/><arg value="${build.dir}/classpath.jar"/>
+                <arg value="--reports-dir"/><arg value="${result.dir}"/>
+                <arg value="--select-class"/><arg value="com.xuecheng.content.CourseBaseInfoServiceTests"/>
+                <arg value="--select-class"/><arg value="com.xuecheng.content.CourseCategoryServiceTests"/>
+            </java>
+        </jacoco:coverage>
+    </target>
+
+    <target name="all-reports" depends="test">
+        <echo message="正在生成 HTML 测试报告..."/>
+        <junitreport todir="${result.dir}">
+            <fileset dir="${result.dir}">
+                <include name="TEST-*.xml"/>
+            </fileset>
+            <report format="frames" todir="${report.html.dir}"/>
+        </junitreport>
+
+        <echo message="正在生成 JaCoCo 代码覆盖率报告..."/>
+        <jacoco:report>
+            <executiondata>
+                <file file="${jacoco.exec.file}"/>
+            </executiondata>
+            <structure name="学成在线内容服务覆盖率报告">
+                <classfiles>
+                    <fileset dir="${classes.dir}"/>
+                </classfiles>
+                <sourcefiles encoding="UTF-8">
+                    <fileset dir="${src.dir}"/>
+                </sourcefiles>
+            </structure>
+            <html destdir="${report.coverage.dir}"/>
+        </jacoco:report>
+
+        <echo message="--------------------------------------------------"/>
+        <echo message="所有报告生成完毕："/>
+        <echo message="测试报告: ${report.html.dir}/index.html"/>
+        <echo message="覆盖率报告: ${report.coverage.dir}/index.html"/>
+        <echo message="--------------------------------------------------"/>
+    </target>
+
+</project>
